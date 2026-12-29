@@ -125,7 +125,7 @@ function makeWebhookContext({ params, headers = {}, body = {}, rawBody }) {
 test('package metadata, dist targets, and hard n8n constraints', () => {
 	const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 	assert.equal(pkg.name, '@sceneflux/n8n-nodes-sceneflux');
-	assert.equal(pkg.version, '0.1.0');
+	assert.match(pkg.version, /^\d+\.\d+\.\d+$/);
 	assert.equal(pkg.license, 'MIT');
 	assert.equal(pkg.homepage, 'https://sceneflux.ai/integrations/n8n');
 	assert.match(pkg.repository.url, /github\.com\/sceneflux\/n8n-nodes-sceneflux/);

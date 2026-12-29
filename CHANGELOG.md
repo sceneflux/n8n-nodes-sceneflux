@@ -5,6 +5,13 @@ All notable changes to `@sceneflux/n8n-nodes-sceneflux` will be documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-29
+
+### Changed
+
+- Validate npm OIDC Trusted Publisher automated release flow via GitHub Actions (`.github/workflows/publish.yml`) with SLSA provenance.
+- Validate package version against semver format in unit tests instead of pinning `0.1.0`.
+
 ## [0.1.0] - 2026-12-22
 
 ### Added
